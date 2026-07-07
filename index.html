@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="header">
+        <nav>
+            <h1>Perfume</h1>
+            <ul>
+                <li>Home |</li>
+                <li>Products |</li>
+                <li>Contacts Us |</li>
+                <li>About Us |</li>
+            </ul>
+        </nav>
+
+    </div>
+    <div class="searchbar">
+        <input id="searchInput" placeholder="Search perfume name">
+    </div>
+    <div class="products">
+        <div class="product" data-name="Velvet Rose">
+            <img src="jeroen-den-otter-2b0JeJTEclQ-unsplash.jpg" alt="Velvet Rose perfume">
+            <h2>Velvet Rose</h2>
+            <p>Velvet Rose opens with a soft bouquet of fresh rose petals and warm amber, creating a rich, elegant aroma that feels luxurious and timeless. This scent evokes romance and comfort with its creamy heart and velvet finish.</p>
+        </div>
+        <div class="product" data-name="Jasmine Dream">
+            <img src="jessica-weiller-So4eFi-d1nc-unsplash.jpg" alt="Jasmine Dream perfume">
+            <h2>Jasmine Dream</h2>
+            <p>Jasmine Dream blends delicate jasmine and vanilla with a sparkling citrus lift for a bright, feminine fragrance. It feels light yet unforgettable, perfect for daytime wear or evenings when you want a graceful floral signature.</p>
+        </div>
+        <div class="product" data-name="Amber Nights">
+            <img src="fernando-andrade-potCPE_Cw8A-unsplash.jpg" alt="Amber Nights perfume">
+            <h2>Amber Nights</h2>
+            <p>Amber Nights features deep amber, sandalwood, and spicy cardamom, delivering a warm, sensual scent profile. This perfume makes a bold statement with its cozy,and its so elegant mysterious character and long-lasting trail.</p>
+        </div>
+        <div class="product" data-name="Citrus Bloom">
+            <img src="jeroen-van-roij-sLQt9PjsCcs-unsplash.jpg" alt="Citrus Bloom perfume">
+            <h2>Citrus Bloom</h2>
+            <p>Citrus Bloom celebrates zesty bergamot, juicy mandarin, and soft white flowers for an energizing fragrance that feels fresh and uplifting. It’s perfect for bright mornings and adds a cheerful, modern elegance to any outfit.</p>
+        </div>
+    </div>
+    <div class="about">
+        <h1 style="text-align: center;">About Us</h1>
+        <p>Perfume is a sensory expression that transforms everyday life into a memorable ritual. Crafted from premium essential oils and delicate floral, woody, and citrus accords, each scent captures a mood and a moment. The right fragrance enhances confidence, creates emotional resonance, and leaves an elegant trail wherever you go. Our selection celebrates balanced compositions, refined bottles, and enduring sillage, making every spray a luxurious statement of style and personality. Whether it is fresh and bright for daytime wear or rich and sensual for evening occasions, perfume adds warmth, sophistication, and a lasting impression.</p>
+    </div>
+    <div class="contact">
+        <h4>Contact  </h4>
+        <p>9847374746</p>
+        <p>perfume@example.com</p>
+        <p style="margin-top: 30px;font-size: 10px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt velit quidem ea iste commodi saepe maxime in quos itaque quam modi, ad vitae esse atque doloribus ipsam? Rerum pariatur quod eveniet, repellat quidem hic praesentium aspernatur iusto ad omnis natus aliquid doloribus eos quas ipsum ipsam ratione? Dicta, sed. Quos, dolor mollitia. Dolores tempora iusto beatae iure optio veritatis temporibus deserunt tenetur! Nihil pariatur velit molestiae ab. Distinctio alias ex sunt atque repellendus eius aperiam ducimus minima consequatur quos pariatur expedita deleniti fugiat dolores ipsum nesciunt reiciendis quisquam, commodi esse, dolore facilis rem? Maxime, reprehenderit ipsa? Enim, accusantium eaque? Nihil!
+        </p>
+
+    </div>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const products = document.querySelectorAll('.product');
+
+        searchInput.addEventListener('input', () => {
+            const query = searchInput.value.trim().toLowerCase();
+
+            products.forEach(product => {
+                const name = product.dataset.name.toLowerCase();
+                const matches = name.includes(query) || query === '';
+                product.style.display = matches ? 'inline-block' : 'none';
+            });
+        });
+    </script>
+    </body>
+</html>
